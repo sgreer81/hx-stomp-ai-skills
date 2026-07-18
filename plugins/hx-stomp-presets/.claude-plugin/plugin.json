@@ -1,0 +1,13 @@
+{
+  "name": "hx-stomp-presets",
+  "description": "Create and modify Line 6 HX Stomp presets as importable .hlx files: block selection from the full ~600-block catalog, DSP budgeting, snapshots, footswitch assignments, and a validator that catches format mistakes before you ever plug in.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Stephen Greer",
+    "url": "https://github.com/sgreer81"
+  },
+  "homepage": "https://github.com/sgreer81/hx-stomp-ai-skills",
+  "repository": "https://github.com/sgreer81/hx-stomp-ai-skills",
+  "license": "MIT",
+  "keywords": ["line6", "hx-stomp", "helix", "guitar", "presets", "hlx", "music"]
+}

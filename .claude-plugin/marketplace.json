@@ -1,0 +1,23 @@
+{
+  "name": "hx-stomp-ai-skills",
+  "owner": {
+    "name": "Stephen Greer",
+    "url": "https://github.com/sgreer81"
+  },
+  "metadata": {
+    "description": "AI skills for the Line 6 HX Stomp — create and modify importable .hlx presets with validated block IDs and parameter formats.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "hx-stomp-presets",
+      "source": "./plugins/hx-stomp-presets",
+      "description": "Create and modify Line 6 HX Stomp presets as importable .hlx files: block selection from the full ~600-block catalog, DSP budgeting, snapshots, footswitch assignments, and a validator that catches format mistakes before you ever plug in.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Stephen Greer"
+      },
+      "keywords": ["line6", "hx-stomp", "helix", "guitar", "presets", "hlx", "music"]
+    }
+  ]
+}

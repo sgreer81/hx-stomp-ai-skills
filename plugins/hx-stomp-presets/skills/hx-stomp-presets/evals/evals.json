@@ -1,0 +1,26 @@
+{
+  "skill_name": "hx-stomp-presets",
+  "evals": [
+    {
+      "id": 0,
+      "eval_name": "u2-delay-electric",
+      "prompt": "Build me an HX Stomp preset for a U2 Edge-style clean electric tone — shimmering clean amp, dotted-eighth delay, a bit of reverb. I play a Strat into two FRFR speakers (stereo). Put the delay on a footswitch so I can kill it between songs. Save the preset as a .hlx file I can import.",
+      "expected_output": "A valid importable .hlx file with device 2162694, an amp+cab (Vox-style) block, tempo-synced dotted-eighth delay on a footswitch, reverb, correct native-unit parameter values.",
+      "files": []
+    },
+    {
+      "id": 1,
+      "eval_name": "modify-worship-preset",
+      "prompt": "Here's my HX Stomp preset file 'Worship Acoustic.hlx'. Make three changes: swap the Hall reverb for a Plate reverb, drop the delay mix to 15%, and make the boost +3 dB instead of +4.5. Don't change anything else. Give me back the updated .hlx.",
+      "expected_output": "The same preset with HD2_ReverbPlate replacing HD2_ReverbHall (with valid Plate params), delay Mix 0.15, Gain block 3.0, and every other field byte-identical in meaning (footswitches, snapshots, comp, EQ untouched).",
+      "files": ["Worship Acoustic.hlx"]
+    },
+    {
+      "id": 2,
+      "eval_name": "ambient-pad-mono",
+      "prompt": "create me an hx stomp patch for ambient swells... i want a huge shimmer type reverb and a long delay, maybe an auto swell so i don't need a volume pedal. i run mono into a single powered speaker. electric guitar w/ humbuckers",
+      "expected_output": "A valid .hlx file with mono-appropriate blocks: an autoswell/attack block, long delay, shimmer-style reverb (e.g. VIC_ReverbShimmer or Ganymede), DSP under budget, device 2162694.",
+      "files": []
+    }
+  ]
+}
